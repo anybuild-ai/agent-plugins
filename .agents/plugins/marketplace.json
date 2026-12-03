@@ -1,0 +1,20 @@
+{
+  "name": "anybuild",
+  "interface": {
+    "displayName": "Anybuild"
+  },
+  "plugins": [
+    {
+      "name": "anybuild",
+      "source": {
+        "source": "local",
+        "path": "./plugins/anybuild"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

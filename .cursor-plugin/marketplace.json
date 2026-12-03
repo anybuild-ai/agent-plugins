@@ -1,0 +1,16 @@
+{
+  "name": "anybuild",
+  "owner": {
+    "name": "Anybuild"
+  },
+  "metadata": {
+    "description": "Provision Anybuild.ai environments, build applications with the anybuild CLI, and work with application data through the Anybuild MCP."
+  },
+  "plugins": [
+    {
+      "name": "anybuild",
+      "source": "plugins/anybuild",
+      "description": "Provision Anybuild.ai environments, build applications with the anybuild CLI, and work with application data through the Anybuild MCP."
+    }
+  ]
+}

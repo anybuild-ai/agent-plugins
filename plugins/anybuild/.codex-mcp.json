@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "anybuild": {
+      "type": "streamable-http",
+      "url": "https://mcp.anybuild.dev/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "registrationUrl": "https://mcp.anybuild.dev/register"
+          }
+        }
+      }
+    }
+  }
+}

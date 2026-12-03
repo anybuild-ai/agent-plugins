@@ -1,0 +1,22 @@
+{
+  "name": "anybuild",
+  "version": "1.0.0",
+  "description": "Provision Anybuild.ai environments, build applications with the anybuild CLI, and work with application data through the Anybuild MCP.",
+  "author": {
+    "name": "Anybuild",
+    "url": "https://anybuild.ai"
+  },
+  "homepage": "https://anybuild.ai/docs/developer-guide/agents/",
+  "repository": "https://github.com/anybuild-ai/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "anybuild",
+    "business-apps",
+    "low-code",
+    "environments",
+    "cli",
+    "mcp",
+    "portals",
+    "data"
+  ]
+}

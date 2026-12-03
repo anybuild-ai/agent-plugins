@@ -1,0 +1,48 @@
+{
+  "name": "anybuild",
+  "version": "1.0.0",
+  "description": "Provision Anybuild.ai environments, build applications with the anybuild CLI, and work with application data through the Anybuild MCP.",
+  "author": {
+    "name": "Anybuild",
+    "url": "https://anybuild.ai"
+  },
+  "homepage": "https://anybuild.ai/docs/developer-guide/agents/",
+  "repository": "https://github.com/anybuild-ai/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "anybuild",
+    "business-apps",
+    "low-code",
+    "environments",
+    "cli",
+    "mcp",
+    "portals",
+    "data"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "interface": {
+    "displayName": "Anybuild",
+    "shortDescription": "Build Anybuild business apps",
+    "longDescription": "Anybuild is a platform for business applications. Create a new Anybuild environment, sign in to your environments, and read or change application data from chat. In coding agents, the bundled skills also guide building and changing applications with the anybuild CLI: data models, backend functions, portals and public sites.",
+    "developerName": "Anybuild",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://anybuild.ai",
+    "privacyPolicyURL": "https://anybuild.ai/privacy.html",
+    "termsOfServiceURL": "https://anybuild.ai/terms.html",
+    "supportURL": "https://anybuild.ai/support.html",
+    "defaultPrompt": [
+      "Create a new Anybuild environment for me",
+      "Connect to my Anybuild environment and show me its applications",
+      "Build an Anybuild app to track customer requests"
+    ],
+    "brandColor": "#1D1D1B",
+    "brandColorDark": "#FFFFFF",
+    "composerIcon": "./assets/anybuild-logo.png",
+    "logo": "./assets/anybuild-logo.png"
+  }
+}

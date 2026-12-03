@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "anybuild": {
+      "type": "http",
+      "url": "https://mcp.anybuild.dev/mcp"
+    }
+  }
+}
