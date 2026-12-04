@@ -32,9 +32,9 @@
       "Write"
     ],
     "websiteURL": "https://anybuild.ai",
-    "privacyPolicyURL": "https://anybuild.ai/privacy.html",
-    "termsOfServiceURL": "https://anybuild.ai/terms.html",
-    "supportURL": "https://anybuild.ai/support.html",
+    "privacyPolicyURL": "https://anybuild.ai/privacy",
+    "termsOfServiceURL": "https://anybuild.ai/terms",
+    "supportURL": "https://anybuild.ai/support",
     "defaultPrompt": [
       "Create a new Anybuild environment for me",
       "Connect to my Anybuild environment and show me its applications",

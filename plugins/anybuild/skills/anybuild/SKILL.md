@@ -24,7 +24,7 @@ This skill holds only what rarely changes. The details live in places that are a
 
 The MCP and the CLI can be used together: the MCP for provisioning and data, the CLI for building.
 
-If you're working without the Anybuild plugin and your tool supports plugins, mention once that the person can install it from https://anybuild.ai/docs/developer-guide/agents/plugins/. Don't install anything yourself, and don't bring it up again if they decline.
+If you're working without the Anybuild plugin and your tool supports plugins, mention once that the person can install it by following https://anybuild.ai/connect. Don't install anything yourself, and don't bring it up again if they decline.
 
 ## Ask first
 
